@@ -1,0 +1,9 @@
+CREATE TABLE users (
+                       id         UUID         PRIMARY KEY,
+                       email      VARCHAR(255) NOT NULL UNIQUE,
+                       username   VARCHAR(100) NOT NULL,
+                       password   VARCHAR(255) NOT NULL,
+                       role       VARCHAR(20)  NOT NULL DEFAULT 'USER',
+                       created_at TIMESTAMPTZ  NOT NULL,
+                       updated_at TIMESTAMPTZ  NOT NULL
+);
